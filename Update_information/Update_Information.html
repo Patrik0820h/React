@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Update Information</title>
+    <link rel="stylesheet" href="update.css">
+</head>
+
+<body>
+
+    <h1>Update Information</h1>
+    <p>Use the form below to edit your information.</p>
+
+    <div class="form-container">
+        <!-- Első név -->
+        <div class="label">First name:</div>
+        <div><input type="text" name="firstname" value="Bruce"></div>
+
+        <!-- Vezetéknév -->
+        <div class="label">Last name:</div>
+        <div><input type="text" name="lastname" value="Phillips"></div>
+
+        <!-- Kedvenc sport -->
+        <div class="label">Favorite sport:</div>
+        <div>
+            <select name="sport">
+                <option value="basketball" selected>basketball</option>
+                <option value="football">football</option>
+                <option value="soccer">soccer</option>
+                <option value="tennis">tennis</option>
+            </select>
+        </div>
+
+        <!-- Nem -->
+        <div class="label">Gender:</div>
+        <div class="options-group">
+            <label><input type="radio" name="gender" value="male"> male</label>
+            <label><input type="radio" name="gender" value="female"> female</label>
+            <label><input type="radio" name="gender" value="notsure" checked> not sure</label>
+        </div>
+
+        <!-- Állam -->
+        <div class="label">State resident:</div>
+        <div>
+            <select name="state">
+                <option value="kansas" selected>Kansas</option>
+                <option value="texas">Texas</option>
+                <option value="california">California</option>
+                <option value="newyork">New York</option>
+            </select>
+        </div>
+
+        <!-- Kor -->
+        <div></div> <!-- Üres cella az igazítás miatt -->
+        <div class="options-group">
+            <label><input type="checkbox" name="age" value="21+" checked> 21 or older</label>
+        </div>
+
+        <!-- Autó márkák -->
+        <div class="label">Car models owned:</div>
+        <div class="options-group">
+            <label><input type="checkbox" name="car" value="ford" checked> Ford</label>
+            <label><input type="checkbox" name="car" value="chrysler"> Chrysler</label>
+            <label><input type="checkbox" name="car" value="toyota"> Toyota</label>
+            <label><input type="checkbox" name="car" value="nissan" checked> Nissan</label>
+        </div>
+
+        <!-- Mentés gomb -->
+        <div class="button-row">
+            <button type="submit">Save Changes</button>
+        </div>
+    </div>
+
+</body>
+
+</html>
